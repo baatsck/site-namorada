@@ -1,0 +1,192 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:linear-gradient(to bottom,#ffe4ec,#fff);
+  color:#333;
+}
+
+/* HERO */
+
+.hero{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+.hero-content h1{
+  font-size:4rem;
+  color:#e11d48;
+}
+
+.hero-content p{
+  margin-top:20px;
+  font-size:1.2rem;
+  max-width:700px;
+}
+
+button{
+  margin-top:30px;
+  padding:15px 30px;
+  border:none;
+  border-radius:15px;
+  background:#e11d48;
+  color:white;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  transform:scale(1.05);
+  background:#be123c;
+}
+
+/* SEÇÕES */
+
+.message,
+.gallery,
+.timeline,
+.flowers{
+  padding:80px 20px;
+}
+
+/* CARDS */
+
+.card,
+.timeline-card{
+  background:white;
+  max-width:900px;
+  margin:auto;
+  padding:40px;
+  border-radius:30px;
+  box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.card h2,
+.gallery h2,
+.timeline h2,
+.flowers h2{
+  text-align:center;
+  color:#e11d48;
+  margin-bottom:30px;
+}
+
+.card p{
+  margin-bottom:20px;
+  line-height:1.8;
+}
+
+/* GALERIA */
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.photo-card{
+  position:relative;
+  overflow:hidden;
+  border-radius:25px;
+}
+
+.photo-card img{
+  width:100%;
+  height:350px;
+  object-fit:cover;
+  transition:.5s;
+}
+
+.photo-card:hover img{
+  transform:scale(1.1);
+}
+
+.overlay{
+  position:absolute;
+  bottom:0;
+  width:100%;
+  background:rgba(0,0,0,.5);
+  color:white;
+  padding:20px;
+}
+
+/* TIMELINE */
+
+.timeline{
+  background:#fff1f5;
+}
+
+.timeline-card{
+  margin-bottom:25px;
+}
+
+.timeline-card h3{
+  color:#e11d48;
+  margin-bottom:10px;
+}
+
+/* FLORES */
+
+.flower-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  gap:20px;
+  max-width:900px;
+  margin:auto;
+}
+
+.flower-grid div{
+  background:white;
+  height:120px;
+  border-radius:25px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:3rem;
+  box-shadow:0 10px 20px rgba(0,0,0,.08);
+  transition:.3s;
+}
+
+.flower-grid div:hover{
+  transform:translateY(-8px);
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  padding:60px 20px;
+}
+
+footer h2{
+  color:#e11d48;
+  margin-bottom:10px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+  .hero-content h1{
+    font-size:2.8rem;
+  }
+
+  .hero-content p{
+    font-size:1rem;
+  }
+
+  .card,
+  .timeline-card{
+    padding:25px;
+  }
+
+}
